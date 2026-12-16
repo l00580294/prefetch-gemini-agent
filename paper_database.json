@@ -124,14 +124,5 @@
     "venue": "📦 arXiv 预印本",
     "is_top": false,
     "review": "1. 核心创新：TileLens通过引入“瓦"
-  },
-  {
-    "title": "SSD: Spatially Speculative Decoding Accelerates Autoregressive Image Generation",
-    "summary": "Autoregressive models excel in visual generation by treating images as 1D sequences of discrete tokens, mirroring language modeling. However, this flattening discards the intrinsic 2D spatial locality of visual signals, creating severe computational bottlenecks during inference. We introduce Spatially Speculative Decoding (SSD), a framework that aligns the predictive objective with the natural geometry of images. Rather than predicting only the immediate next token in a 1D sequence, our model simultaneously predicts the adjacent horizontal token and the token directly below it. By capitalizing on this 2D spatial correlation, spatially speculative decoding overcomes the memory wall in visual inference. Our approach accelerates autoregressive image generation by up to 13.3x while maintaining high fidelity on DPG-Bench and GenEval. Our results suggest that respecting the underlying geometry of vision unlocks massive computational efficiencies, paving the way for real-time, high-resolution autoregressive generative models.",
-    "url": "http://arxiv.org/abs/2606.20543v1",
-    "date": "2026-06-18",
-    "venue": "📦 arXiv 预印本",
-    "is_top": false,
-    "review": "专家解读生成失败（触发频控限制）。"
   }
 ]
